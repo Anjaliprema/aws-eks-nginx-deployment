@@ -42,25 +42,26 @@ Step-by-step commands: [INSTALLATION.md](INSTALLATION.md)
 ## Output
 
 ### Application live through the load balancer
-![NGINX welcome page](screenshots/05-nginx-page.png)
+![NGINX welcome page](screenshots/nginx-page.png)
 
 ### EKS cluster
-![EKS cluster](screenshots/01-eks-cluster.png)
+![EKS cluster](screenshots/eks-cluster.png)
 
 ### EC2 instances
-![EC2 instances](screenshots/02-ec2-instances.png)
+![EC2 instances](screenshots/ec2-instances.png)
 
 ### Load balancer
-![Load balancer](screenshots/03-load-balancer.png)
+![Load balancer](screenshots/load-balancer.png)
 
 ### Healthy targets
-![Target instances](screenshots/04-target-instances.png)
+![Target instances](screenshots/target-instances.png)
 
 ### Networking provisioned by eksctl
-![VPC resource map](screenshots/06-vpc-resource-map.png)
-![Subnets](screenshots/07-subnets.png)
-![Route tables](screenshots/08-route-tables.png)
-![Internet gateway](screenshots/09-internet-gateway.png)
+![VPC list](screenshots/vpc-list.png)
+![VPC resource map](screenshots/vpc-resource-map.png)
+![Subnets](screenshots/subnets.png)
+![Route tables](screenshots/route-tables.png)
+![Internet gateway](screenshots/internet-gateway.png)
 
 ## Key Learnings
 
